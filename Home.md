@@ -1,3 +1,3 @@
 Welcome to the project-celestial-corona wiki!
 
-![image](https://github.com/user-attachments/assets/8c6c1345-f076-4e2d-b931-270df05fe42c)
+![image](https://github.com/user-attachments/assets/fb9bbd40-4690-4a53-b6d0-e23d715fb5c1)
