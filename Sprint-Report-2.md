@@ -13,7 +13,7 @@ Team:
 > 4. Peidong Chen - Dev Team 
 
 ### ## Burn Up Chart 
-
+![image](https://github.com/user-attachments/assets/fa7bba79-51e6-4be9-8658-cead0c493606)
 
 
 
