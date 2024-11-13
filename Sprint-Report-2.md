@@ -5,3 +5,7 @@
 * [Project Website](https://project-celestial-corona.onrender.com/)
 * [Github ](https://github.com/yale-mgt-656-fall-2024/project-celestial-corona)
 
+### Sprint Recap 
+Team:
+> 1. Mariah Smith 
+
