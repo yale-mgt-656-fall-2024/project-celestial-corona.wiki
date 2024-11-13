@@ -7,5 +7,13 @@
 
 ### Sprint Recap 
 Team:
-> 1. Mariah Smith 
+> 1. Mariah Smith - Product Owner 
+> 2. Judy Hua - Sprint Master 
+> 3. Caleb Nieh - Dev Team 
+> 4. Peidong Chen - Dev Team 
+
+Burn Up Chart 
+
+
+
 
