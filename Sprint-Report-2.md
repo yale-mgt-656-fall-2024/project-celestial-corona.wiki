@@ -19,10 +19,10 @@ Team:
 
 ### What we Accomplished
 * Created a prioritization label to better identify how to prioritize tasks. 
-> P0 = Something Major is broken or is a blocker for another story 
-> P1 = Project Requirement (Based on Automatic Grader) 
-> P2 = Not a requirement but helps support our goals of having a website A.) That allows you to add events and B.) Increases basic UX experience allowing users to easily navigate website and find events of interest to them/ 
-> P3 = Going above and Beyond Requirements (Added functionality)
+> * P0 = Something Major is broken or is a blocker for another story 
+> * P1 = Project Requirement (Based on Automatic Grader) 
+> * P2 = Not a requirement but helps support our goals of having a website A.) That allows you to add events and B.) Increases basic UX experience allowing users to easily navigate website and find events of interest to them/ 
+> * P3 = Going above and Beyond Requirements (Added functionality)
   
 
 
