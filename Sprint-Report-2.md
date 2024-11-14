@@ -23,6 +23,9 @@ Team:
 > * P1 = Project Requirement (Based on Automatic Grader) 
 > * P2 = Not a requirement but helps support our goals of having a website A.) That allows you to add events and B.) Increases basic UX experience allowing users to easily navigate website and find events of interest to them/ 
 > * P3 = Going above and Beyond Requirements (Added functionality)
+
+* Completed over 50% of the requirements 
+* We also created a points estimation system to better track our work and the time spent. 
   
 
 
