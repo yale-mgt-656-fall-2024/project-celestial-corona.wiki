@@ -32,16 +32,16 @@
 
 ## Sprint Meetings Summary
 
-### 11/6 Sprint Planning Meeting
-- Identified and prioritized tasks to be completed in the sprint.
-- Discussed the need to improve team communication.
+### 11/13 Sprint Planning Meeting
+- Identified and prioritized tasks to be completed during the sprint.
+- The development team selected tasks and delegated work among team members. 
 
 ### Ongoing: Daily Scrum via WhatsApp
 - Team members provide daily updates on completed pushes, ongoing work, and blockers.
 
-### 11/13 Sprint Review and Retrospective
-- Reflected on completed tasks and gathered feedback.
-- Identified the need to use GitHub Issues more effectively to adhere closely to Agile methodologies.
+### 11/20 Sprint Review and Retrospective
+- Reflected on completed tasks and gathered feedback on their implementation.
+- Discussed potential features to enhance usability and provide additional value beyond the core requirements.
 
 ## Notes from PM and Scrum Master
-The team has demonstrated dedication and efficiency during this sprint, contributing to a fast-paced work environment and significant progress toward project goals. The goal of the next sprint is to polish core features and enhance the website's presentation. This will involve refining key functionalities, improving navigation, and ensuring a cohesive design across all pages. Additionally, the next sprint will focus on avoiding duplicate work by ensuring clearer task assignments and better utilization of tools like GitHub Issues. Adhering more closely to Agile practices, such as maintaining regular updates and thorough backlog management, will help streamline processes and keep the team aligned on sprint objectives. 
+The team performed exceptionally well during this sprint, successfully completing most of the challenging requirements needed to establish the website's core functionality. With the foundational features in place, the focus for the next sprint will shift toward enhancing the website's visual appeal and user experience. Efforts will center on refining the design, improving navigation, and implementing additional features that add value and usability to the platform. These enhancements will ensure the website not only meets functional expectations but also provides a polished, user-friendly experience.
