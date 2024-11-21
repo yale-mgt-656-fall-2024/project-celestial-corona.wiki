@@ -11,29 +11,24 @@
 > 3. Caleb Nieh - Dev Team 
 > 4. Peidong Chen - Dev Team 
 
-### Sprint Goal: establish fundamental functions for the website
+### Sprint Goal: Pass the grading test by successfully implementing and completing all core functions of the application.
 
 ### Deliverables
-**Created a prioritization label** to better identify how to prioritize tasks. 
-> * P0 = Something Major is broken or is a blocker for another story 
-> * P1 = Project Requirement (Based on Automatic Grader) 
-> * P2 = Not a requirement but helps support our goals of having a website A.) That allows you to add events and B.) Increases basic UX experience allowing users to easily navigate website and find events of interest to them/ 
-> * P3 = Going above and Beyond Requirements (Added functionality)
-
-**Progress summary:** In this sprint, the team focused on implementing core features and resolving critical issues to establish a robust framework for the website. Key tasks included improving navigation, enhancing event functionalities, and ensuring all pages contained the necessary structural elements. 
+**Progress summary:** In this sprint, the team focused on improving platform functionality and user experience. Key achievements included implementing error-checking for images, dates, and locations, refining event creation to include time, enhancing RSVP handling, and adding features like email confirmation codes and donation support. Additionally, an API for JSON retrieval and a CSS framework were integrated, ensuring a more robust and user-friendly platform.
 
 **Resolved issues:**
-![closed issues](https://github.com/user-attachments/assets/b66e9b14-49fa-48da-afa9-d588c93660b0)
+![closed issues](https://github.com/user-attachments/assets/e62d5f41-dd99-4a87-8880-481c598e5a49)
 
 ### Burn-Up Chart 
-![image](https://github.com/user-attachments/assets/fa7bba79-51e6-4be9-8658-cead0c493606)
+![image](https://github.com/user-attachments/assets/9729aa41-a49d-4f39-bee9-c3094ea12eb9)
 
 ### Sprint Velocity
 | Sprint       | Story Points Completed |
 |--------------|-------------------------|
 | Sprint 1     | 19                      |
 | Sprint 2     | 29                      |
-| **Avg. Velocity**  | 24                      |
+| Sprint 3     | 29                      |
+| **Avg. Velocity**  | 25.67                      |
 
 ## Sprint Meetings Summary
 
