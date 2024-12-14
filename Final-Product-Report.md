@@ -21,7 +21,8 @@
 ![Screenshot 2024-12-13 at 6 34 22 PM](https://github.com/user-attachments/assets/ae59292b-2b10-402e-b3b1-da7fe0495580)
 
 ### Burn-Up Chart (All Iterations) 
-![Screenshot 2024-12-13 at 6 49 11 PM](https://github.com/user-attachments/assets/c58adeb9-bb91-439a-b7f7-b3b186508168)
+![Screenshot 2024-12-13 at 7 10 17 PM](https://github.com/user-attachments/assets/49f92a4e-f4ac-431f-a394-076b7ff13e56)
+
 
 ### Sprint Velocity 
 | Sprint       | Story Points Completed |
