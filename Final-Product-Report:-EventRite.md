@@ -37,6 +37,21 @@
 | Sprint 4     | 28                      |
 | **Avg. Velocity**  | 26.25 
 
+
+## Traffic Summary
+We had 669 hits to our page, of which 664 was sent by the traffic source containing .yale.edu. The referrer breakdown is as following: 
+
+| User Referral     | % of Traffic  |
+|--------------|-------------------------|
+| law.yale.edu      | 57%                     |
+| divinity.yale.edu    | 20%                      |
+| search.yale.edu     | 17%                     |
+| som.yale.edu    | 4%                     |
+| medicine.yale.edu | 1%.                |
+
+<img width="625" alt="Screenshot 2024-12-13 at 11 04 30 PM" src="https://github.com/user-attachments/assets/f2061dea-4de3-4a1d-b778-157f6be9739a" />
+
+  
 ## Sprint Meetings Summary
 
 ### 11/21 Sprint Planning Meeting
