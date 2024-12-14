@@ -23,6 +23,10 @@
 ### Burn-Up Chart (All Iterations) 
 ![Screenshot 2024-12-13 at 7 10 17 PM](https://github.com/user-attachments/assets/49f92a4e-f4ac-431f-a394-076b7ff13e56)
 
+### Grading Rubric (Everything Passes)
+
+![Screenshot 2024-12-13 at 7 11 51 PM](https://github.com/user-attachments/assets/43c12686-7028-40ae-8895-3e593e7a3e92)
+
 
 ### Sprint Velocity 
 | Sprint       | Story Points Completed |
